@@ -13,6 +13,7 @@
 [![HuggingFace Dataset](https://img.shields.io/badge/🤗%20HuggingFace-MemGUI--3K-yellow.svg)](https://huggingface.co/datasets/lgy0404/MemGUI-3K)
 [![HuggingFace Model](https://img.shields.io/badge/🤗%20HuggingFace-MemGUI--8B--SFT-purple.svg)](https://huggingface.co/lgy0404/MemGUI-8B-SFT)
 [![Project Page](https://img.shields.io/badge/🌐%20Project-Page-orange.svg)](https://memgui-agent.github.io/)
+[![QbitAI Report](https://img.shields.io/badge/QbitAI-Report-red.svg)](https://mp.weixin.qq.com/s/6xtWMKsp0uvrsPUrhVXmTw)
 [![MemGUI-Bench](https://img.shields.io/badge/📊%20MemGUI--Bench-Trajectories-blue.svg)](https://lgy0404.github.io/MemGUI-Bench/)
 [![MobileWorld](https://img.shields.io/badge/📊%20MobileWorld-Trajectories-green.svg)](https://tongyi-mai.github.io/MobileWorld/)
 
@@ -30,6 +31,8 @@
 
 ## 🔥 News
 
+- **2026-07-08**: MemGUI-Agent was featured by QbitAI:
+  [让GUI Agent不再「边做边忘」：快手、浙大提出MemGUI-Agent，攻克长程GUI任务](https://mp.weixin.qq.com/s/6xtWMKsp0uvrsPUrhVXmTw).
 - **2026-06-23**: Open-sourced the
   [code repository](https://github.com/kwai/MemGUI-Agent).
 - **2026-06-19**: Paper preprint is available on
