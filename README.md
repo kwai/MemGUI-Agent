@@ -188,16 +188,6 @@ For questions about the paper, code, or released artifacts, contact
 [guangyiliu@zju.edu.cn](mailto:guangyiliu@zju.edu.cn) or the corresponding
 author at [yongliu@iipc.zju.edu.cn](mailto:yongliu@iipc.zju.edu.cn).
 
-## ⭐ Star History
-
-<a href="https://www.star-history.com/#kwai/MemGUI-Agent&Date">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=kwai/MemGUI-Agent&type=Date&theme=dark">
-    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=kwai/MemGUI-Agent&type=Date">
-    <img alt="Star History Chart" src="https://api.star-history.com/svg?repos=kwai/MemGUI-Agent&type=Date">
-  </picture>
-</a>
-
 ## Citation
 
 ```bibtex
