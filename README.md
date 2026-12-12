@@ -21,7 +21,7 @@
 
 <br>
 
-<video src="https://github.com/user-attachments/assets/ab297bcd-80ed-411b-bcde-ab47e599975e" controls muted width="840"></video>
+https://github.com/user-attachments/assets/ab297bcd-80ed-411b-bcde-ab47e599975e
 
 <br>
 
