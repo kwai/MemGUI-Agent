@@ -5,7 +5,7 @@
   MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent with Proactive Context Management
 </h1>
 
-
+[![Accepted at ICLR 2027](https://img.shields.io/badge/ICLR_2027-Accepted-7a48cf.svg)](https://memgui-agent.github.io/#citation)
 [![Python](https://img.shields.io/badge/Python-3.10%2B-blue.svg)](https://www.python.org/)
 [![License](https://img.shields.io/badge/License-Apache_2.0-green.svg)](https://opensource.org/licenses/Apache-2.0)
 [![Stars](https://img.shields.io/github/stars/kwai/MemGUI-Agent?style=social)](https://github.com/kwai/MemGUI-Agent/stargazers)
@@ -31,6 +31,7 @@ https://github.com/user-attachments/assets/ab297bcd-80ed-411b-bcde-ab47e599975e
 
 ## 🔥 News
 
+- **2026-12-18** 🎉 [MemGUI-Agent](https://arxiv.org/abs/2606.19926) was accepted at **ICLR 2027**!
 - **2026-07-08**: MemGUI-Agent was featured by QbitAI:
   [让GUI Agent不再「边做边忘」：快手、浙大提出MemGUI-Agent，攻克长程GUI任务](https://mp.weixin.qq.com/s/6xtWMKsp0uvrsPUrhVXmTw).
 - **2026-06-23**: Open-sourced the
@@ -191,11 +192,12 @@ author at [yongliu@iipc.zju.edu.cn](mailto:yongliu@iipc.zju.edu.cn).
 ## Citation
 
 ```bibtex
-@article{liu2026memgui,
-  title={MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent with Proactive Context Management},
+@inproceedings{liu2027memgui,
+  title={{MemGUI-Agent}: An End-to-End Long-Horizon Mobile {GUI} Agent with Proactive Context Management},
   author={Liu, Guangyi and Wu, Gao and Liu, Congxiao and Zhao, Pengxiang and Liu, Liang and Li, Mading and Zhang, Qi and Wang, Mengyan and Guo, Liang and Liu, Yong},
-  journal={arXiv preprint arXiv:2606.19926},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  url={https://arxiv.org/abs/2606.19926}
 }
 ```
 

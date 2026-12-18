@@ -98,10 +98,11 @@ MemGUI-3K is released under the Apache License 2.0.
 ## Citation
 
 ```bibtex
-@article{liu2026memgui,
-  title={MemGUI-Agent: An End-to-End Long-Horizon Mobile GUI Agent with Proactive Context Management},
+@inproceedings{liu2027memgui,
+  title={{MemGUI-Agent}: An End-to-End Long-Horizon Mobile {GUI} Agent with Proactive Context Management},
   author={Liu, Guangyi and Wu, Gao and Liu, Congxiao and Zhao, Pengxiang and Liu, Liang and Li, Mading and Zhang, Qi and Wang, Mengyan and Guo, Liang and Liu, Yong},
-  journal={arXiv preprint arXiv:2606.19926},
-  year={2026}
+  booktitle={International Conference on Learning Representations (ICLR)},
+  year={2027},
+  url={https://arxiv.org/abs/2606.19926}
 }
 ```
