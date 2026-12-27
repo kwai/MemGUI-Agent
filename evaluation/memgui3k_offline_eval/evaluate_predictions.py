@@ -484,7 +484,13 @@ def evaluate(predictions_path: str, gold_path: str) -> Tuple[Dict, List[Dict]]:
     traj_groups = defaultdict(list)
     for sr in step_results:
         traj_groups[sr["task_id"]].append(sr)
-    traj_full_match = sum(1 for steps in traj_groups.values() if all(s["match_success"] for s in steps))
+    # A limited or interrupted run may have predictions for only part of a task.
+    gold_steps = Counter(task_id for task_id, _ in golds)
+    traj_full_match = sum(
+        1
+        for task_id, steps in traj_groups.items()
+        if len(steps) == gold_steps[task_id] and all(s["match_success"] for s in steps)
+    )
 
     # ── Build report ──
     def _safe_pct(n, d):
